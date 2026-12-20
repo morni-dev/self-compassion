@@ -1,10 +1,49 @@
-<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>自我关怀量表 · 静心小记</title>
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>自我关怀量表</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:950px;padding:0 22px 56px;background:#f7f6ef;color:#343138;font:16px/1.7 system-ui,sans-serif}nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}nav{padding:19px 0;color:#60384f}header{background:radial-gradient(circle at 92% 120%,#e2a57b80 0 17%,transparent 17.2%),radial-gradient(circle at 100% 130%,#afc6b9 0 35%,transparent 35.2%),#e8ebe1;padding:32px;border-radius:24px}h1,h2{font-family:Georgia,'Songti SC',serif;color:#522e46;margin:8px 0;line-height:1.4}h1{font-size:clamp(28px,5vw,40px)}p{margin:8px 0}header p{max-width:74%}small,aside{font-size:14px;color:#63655f}button,input{font:inherit;accent-color:#683955}button{border:1px solid #d9cbd3;background:#fffefa;color:#64364e;cursor:pointer;border-radius:32px;padding:9px 18px}button:hover{border-color:#67304e}.primary{background:#673750;color:white;border-color:transparent}section{background:#fffefa;border:1px solid #eae5dc;border-radius:20px;padding:24px;margin:18px 0}progress{width:100%;height:8px;accent-color:#64806d}article{padding:20px 0;border-bottom:1px solid #ece7df}article b{color:#96657f;margin-right:12px}.opts{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:14px}label{cursor:pointer}.opts input{position:absolute;opacity:0;width:1px}.opts span{display:block;text-align:center;padding:6px 0;background:#f6f3ef;border-radius:12px;color:#674359;font-size:14px;border:1px solid transparent}.opts strong{display:block;font-size:18px}.opts input:checked+span{background:#693954;color:white}.opts input:focus-visible+span{outline:3px solid #977754}footer{margin-top:18px}#err{color:#993724}.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}i{display:block;background:#edece6;border-radius:10px;height:8px;margin:7px 0 16px}i em{display:block;height:100%;border-radius:inherit;background:#57806e}.neg em{background:#aa6b88}h3{margin:14px 0}.score{font:bold 52px Georgia;color:#633751}form input:not([type=checkbox]){display:block;padding:11px;width:100%;border:1px solid #c9c6bb;border-radius:10px;margin:6px 0 12px}details{padding:12px 0}summary{cursor:pointer;color:#663650}#history button{display:block;margin:8px 0}button:disabled{opacity:.5}a{color:#526e61}
-@media(max-width:600px){body{padding:0 12px 36px}section,header{padding:16px}.opts{gap:4px}.opts span{font-size:12px;line-height:1.55;padding:9px 0}header p{max-width:90%}.cols{grid-template-columns:1fr;gap:4px}nav button,footer button{padding:8px 12px;font-size:14px}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:900px;padding:0 24px 64px;background:#F6F5F0;color:#292824;font:16px/1.75 "Noto Sans SC","Microsoft YaHei","微软雅黑","PingFang SC",system-ui,sans-serif}
+nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{padding:22px 0;border-bottom:1px solid #D8D5CC;color:#292824}
+header{background:#FBFAF7;border:1px solid #D2CFC6;border-radius:14px;padding:34px 36px;margin-top:24px}
+h1,h2{font-family:"Noto Sans SC","Microsoft YaHei","微软雅黑","PingFang SC",system-ui,sans-serif;color:#292824;margin:8px 0 16px;line-height:1.35}
+h1{font-size:clamp(36px,6vw,50px);font-weight:700;letter-spacing:.01em}
+h2{font-size:25px}
+p{margin:10px 0}
+header p{max-width:100%}
+small,aside{font-size:14px;color:#555}
+button,input{font:inherit;accent-color:#222}
+button{border:1px solid #555;background:#fff;color:#222;cursor:pointer;border-radius:8px;padding:9px 18px}
+button:hover{border-color:#000;background:#f5f5f5}
+.primary{background:#222;color:#fff;border-color:#222}
+.primary:hover{background:#444;color:#fff}
+section{background:#FBFAF7;border:1px solid #D2CFC6;border-radius:14px;padding:26px;margin:20px 0}
+progress{width:100%;height:8px;accent-color:#333}
+article{padding:20px 0;border-bottom:1px solid #ddd}
+article b{color:#333;margin-right:12px}
+.opts{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px}
+label{cursor:pointer}
+.opts input{position:absolute;opacity:0;width:1px}
+.opts span{display:block;text-align:center;padding:8px 3px;background:#FDFCF9;color:#333;font-size:14px;border:1px solid #D2CFC6;border-radius:8px}
+.opts strong{display:block;font-size:18px}
+.opts input:checked+span{background:#222;color:#fff;border-color:#222}
+.opts input:focus-visible+span{outline:3px solid #777;outline-offset:2px}
+footer{margin-top:20px}
+#err{color:#8b1e1e}.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+i{display:block;background:#E7E4DC;border-radius:999px;height:8px;margin:7px 0 16px}
+i em{display:block;height:100%;border-radius:999px;background:#777}
+.neg em{background:#888}
+h3{margin:14px 0}
+.score{font:bold 56px system-ui,sans-serif;color:#111}
+form input:not([type=checkbox]){display:block;padding:11px;width:100%;border:1px solid #999;border-radius:8px;margin:6px 0 12px}
+details{padding:12px 0;border-top:1px solid #ddd}
+summary{cursor:pointer;color:#222}
+#history button{display:block;margin:8px 0}
+button:disabled{opacity:.5}a{color:#333}
+textarea{border-radius:8px!important;border:1px solid #D2CFC6!important;background:#FDFCF9}
+@media(max-width:600px){body{padding:0 14px 40px}section,header{padding:18px}header{margin-top:16px}h1{font-size:36px}.opts{gap:5px}.opts span{font-size:12px;line-height:1.5;padding:9px 2px}.cols{grid-template-columns:1fr;gap:4px}nav button,footer button{padding:8px 12px;font-size:14px}}
 @media print{nav,button,form,details,#contactBox,aside{display:none!important}body{background:white;padding:0;font-size:14px}.cols{grid-template-columns:1fr 1fr}section{margin:6px;padding:10px}*{print-color-adjust:exact}}
 </style>
-<nav><b>静心小记　/　自我关怀</b><button onclick="historyView()">本机记录</button></nav>
+<nav><b>人生并非完美无缺、无往不利，我们需要学习在痛苦时关怀自己。</b></nav>
 <main id=app></main>
 <aside>依据 Kristin Neff（2003）的 <a href="https://self-compassion.org/self-compassion-scales-for-researchers/" target="_blank" rel="noreferrer">Self-Compassion Scale</a> 26 题版翻译。本站为非官方中文译本，未独立验证，仅供自我了解，不能用于诊断。答案及得分只在浏览器内处理。</aside>
 <script>
@@ -44,20 +83,12 @@ for(let i=cuts[step];i<cuts[step+1];i++)html+='<article id=q'+i+' role=group ari
 draw(html+'<p role=alert id=err></p><footer><button onclick="step--;quiz()" '+(!step?'disabled':'')+'>上一页</button><button class=primary onclick="next()">'+(step===4?'生成个人报告':'下一页　→')+'</button></footer></section>');progressUpdate()}
 function progressUpdate(){$('count').textContent='已答 '+ans.filter(Boolean).length+' / 26';$('bar').value=ans.filter(Boolean).length;$('err').textContent=''}
 function next(){let i=ans.indexOf(0);if(i>=0&&i<cuts[step+1]){$('err').textContent='请先完成第 '+(i+1)+' 题';let q=$('q'+i);q.querySelector('input').focus();q.scrollIntoView({block:'center'});return}if(step<4){step++;quiz()}else report({a:ans.slice(),t:Date.now()},false)}
-function records(){let r=JSON.parse(localStorage.getItem(key)||'[]');return r.filter(x=>Number.isFinite(x.t)&&Array.isArray(x.a)&&x.a.length===26&&x.a.every(v=>Number.isInteger(v)&&v>=1&&v<=5))}
 function when(t){return new Date(t).toLocaleString('zh-CN',{hour12:false})}
-function save(){try{let r=records();if(!r.some(x=>x.t===current.t))r.unshift(current);localStorage.setItem(key,JSON.stringify(r));$('saved').textContent='已保存到本机记录'}catch{$('saved').textContent='浏览器无法保存，请使用打印功能。'}}
-function historyView(){let r;try{r=records()}catch{r=null}
-draw('<section><h2>本机记录</h2><p>仅在当前设备的这个浏览器内可见。共用设备请谨慎保存，清除网站数据会移除记录。</p><div id=history></div><button id=back>返回</button></section>')
-$('back').onclick=()=>screen==='quiz'?quiz():report(current,screen==='past')
-$('history').textContent=!r?'无法访问本机记录':r.length?'':'还没有保存过报告。'
-r?.forEach(x=>{let row=document.createElement('div');row.className='line';let b=document.createElement('button');b.textContent=when(x.t)+' · '+score(x.a).total.toFixed(2)+' 分';b.onclick=()=>report(x,true);let del=document.createElement('button');del.textContent='删除';del.onclick=()=>{if(confirm('从本机删除这份报告？')){localStorage.setItem(key,JSON.stringify(records().filter(y=>y.t!==x.t)));if(current?.t===x.t)screen='quiz';historyView()}};row.append(b,del);$('history').append(row)})}
 function report(x,past){current=x;screen=past?'past':'report';let {v,total}=score(x.a),band=total<2.5?0:total<=3.5?1:2
 function col(j){return '<div class="'+(j?'neg':'')+'"><h3>'+(j?'负向自我回应':'积极自我回应')+'</h3>'+v.map((n,i)=>Math.floor(i/3)===j?'<div class=line>'+names[i]+'<b>'+n.toFixed(2)+'</b></div><i><em style="width:'+n*20+'%"></em></i>':'').join('')+'</div>'}
 let tips=['当你想责备自己时，试着写一句你会对好朋友说的话，再把它送给自己。','当你觉得只有自己做不好时，想想一个也有过相似经历的人。','试着给感受起个名字，比如“我现在有些失落”，再留意几次自然的呼吸。']
 let suggestions=tips.filter((_,i)=>v[i]<3||v[i+3]>3)
-draw('<header><small>'+when(x.t)+'</small><h1>你的自我关怀报告</h1>总体评分　<span class=score>'+total.toFixed(2)+'</span> / 5<p>'+['相对较低。困难时，可以试着多给自己一些支持。','中等。你已经在一些时候关照自己，可以继续练习。','相对较高。你常能像对待朋友一样支持自己。'][band]+'</p></header><section><h2>如何理解总分</h2><p>以 3 分为参考。低于 2.50 分为相对较低，2.50 至 3.50 分为中等，高于 3.50 分为相对较高。区间仅作大致参考。</p><div class=cols>'+col(0)+col(1)+'</div><p>每项为 1 至 5 分，越高表示这种回应越常出现。总分取六项均值，其中三项负向回应按“6 减原分”计算。上方保留原分。</p><h3>可以从哪里开始</h3><p>善待自己可以缓和自我评判。共同人性指看见他人也会经历困难，有助于减轻孤立感。正念帮助你觉察情绪，减少被感受完全淹没的时刻。</p>'+(suggestions.length?suggestions:['回想一次你善待自己的经历，记下当时对你有帮助的做法。']).map(t=>'<p>· '+t+'</p>').join('')+'<details><summary>查看我的 26 项回答</summary>'+Q.map((q,i)=>'<p>'+(i+1)+'. '+q+' <b>'+x.a[i]+' · '+labels[x.a[i]-1]+'</b></p>').join('')+'</details><footer><button class=primary onclick="save()">保存到本机</button><button onclick="print()">打印 / 存为 PDF</button><button id=edit>'+(past?'返回记录':'修改作答')+'</button><button id=reset>重新测评</button></footer><p id=saved role=status></p><small>仅在点击保存后保留记录，同一浏览器的使用者可查看。</small></section><section id=contactBox><h2>分享报告摘要</h2><p>只分享下方文字，不含逐题回答。可以先编辑，再发给你信任的人。</p><textarea aria-label="报告摘要" id=summary rows=7 style="width:100%;font:inherit;color:inherit;border:1px solid #cbbfc6;border-radius:12px;padding:12px"></textarea><footer><button id=copyText>复制摘要</button><button id=download>下载文本</button><button class=primary id=shareText>分享摘要</button></footer><p id=status role=status></p></section>')
-$('edit').onclick=past?historyView:quiz
+draw('<header><h1>你的自我关怀报告</h1>总体评分　<span class=score>'+total.toFixed(2)+'</span> / 5<p>'+['相对较低。困难时，可以试着多给自己一些支持。','中等。你已经在一些时候关照自己，可以继续练习。','相对较高。你常能像对待朋友一样支持自己。'][band]+'</p></header><section><h2>如何理解总分</h2><p>以 3 分为参考。低于 2.50 分为相对较低，2.50 至 3.50 分为中等，高于 3.50 分为相对较高。区间仅作大致参考。</p><div class=cols>'+col(0)+col(1)+'</div><p>每项为 1 至 5 分，越高表示这种回应越常出现。总分取六项均值，其中三项负向回应按“6 减原分”计算。上方保留原分。</p><h3>可以从哪里开始</h3><p>善待自己可以缓和自我评判。共同人性指看见他人也会经历困难，有助于减轻孤立感。正念帮助你觉察情绪，减少被感受完全淹没的时刻。</p>'+(suggestions.length?suggestions:['回想一次你善待自己的经历，记下当时对你有帮助的做法。']).map(t=>'<p>· '+t+'</p>').join('')+'<footer><button onclick="print()">打印 / 存为 PDF</button><button id=reset>重新测评</button></footer></section><section id=contactBox><h2>分享报告摘要</h2><p>只分享下方文字，不含逐题回答。可以先编辑，再发给你信任的人。</p><textarea aria-label="报告摘要" id=summary rows=7 style="width:100%;font:inherit;color:inherit;border:1px solid #cbbfc6;border-radius:12px;padding:12px"></textarea><footer><button id=copyText>复制摘要</button><button id=download>下载文本</button><button class=primary id=shareText>分享摘要</button></footer><p id=status role=status></p></section>')
 $('reset').onclick=()=>{if(confirm('重新开始？未保存的作答将丢失。')){ans.fill(0);step=0;current=null;quiz()}}
 
 const area=$('summary'),status=$('status')
